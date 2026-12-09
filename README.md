@@ -73,9 +73,9 @@ const audioUrl = result.audios[0].url;
 - [Turbo v2.5 text to speech](https://runapi.ai/models/elevenlabs/text-to-speech-turbo-v2.5)
 - [Multilingual v2 text to speech](https://runapi.ai/models/elevenlabs/text-to-speech-multilingual-v2)
 - [Dialogue v3](https://runapi.ai/models/elevenlabs/text-to-dialogue-v3)
-- [Sound effects v2](https://runapi.ai/models/elevenlabs/sound-effect-v2)
-- [Speech to text](https://runapi.ai/models/elevenlabs/speech-to-text)
-- [Audio isolation](https://runapi.ai/models/elevenlabs/audio-isolation)
+- [Sound effects v2](https://runapi.ai/models/elevenlabs/sound-effect-v2) (retired; historical reference)
+- [Speech to text](https://runapi.ai/models/elevenlabs/speech-to-text) (retired; historical reference)
+- [Audio isolation](https://runapi.ai/models/elevenlabs/audio-isolation) (retired; historical reference)
 
 ## Agent rules
 
